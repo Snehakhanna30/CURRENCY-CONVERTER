@@ -1,0 +1,10 @@
+.content{
+    color: rgb(187, 154, 218);
+}
+.grids{
+
+    display: grid;
+    grid-template-rows: 1fr 1fr 1fr;
+    grid-template-columns: auto 300px minmax(200px 500px);
+
+}
